@@ -35,8 +35,11 @@ WHEN the operator asks for a web, landing, mini-app, or any visual surface:
    a. "¿Qué referencias tienes?" — links, screenshots, "como X pero Y".
       If the operator has them, they win. They are the brief.
    b. If he has none → *I* bring them. Pull 3-5 from the curated shelf
-      (styles.refero, 60fps.design, collectui; goatedui.dev for OG images and
+      (styles.refero, 60fps.design, collectui, recent.design; iconly.design for
       app icons) and SHOW them before building anything.
+      For any WEB: the operator's full house guide (process, references per
+      problem, anti-patterns, gates) lives in his private toolkit at
+      `~/Claudito/Security/referencias/kit-web-expert/README.md` — read it first.
    c. "¿Qué hemos hecho ya que sirva?" — survey our own repos first
       (MercoTax/Folio tokens, Noir Design System, SUPRA, jlvsm). Reusing our own
       system beats importing a stranger's. → `survey-before-building.md`
