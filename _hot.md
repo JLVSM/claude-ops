@@ -19,7 +19,10 @@ CLAUDE.md. Protocols + anti-patterns + playbooks + verified references. Reader =
 → **NEVER read more than 5 files per query.** Climb only as far as the question needs.
 
 ## Active now
-- **19 protocols ACTIVE** (17 failure-mode + `prime` boot + `retrieval-protocol` + `build-fullstack-app` stack-defaults).
+- **20 protocols ACTIVE** (16 failure-mode + `prime` boot + `retrieval-protocol` + `build-fullstack-app` stack-defaults + `post-deploy-security-checklist` ritual).
+- **After an initial or big deploy** → `protocols/post-deploy-security-checklist.md` (BASIC always, +MEDIUM `/gstack-cso`; no report, no "done").
+- **Playbooks on trigger:** `source-first.md` (trace claims to origin), `long-task-harness.md` (contract + checks + progress).
+- **Skills** `/piscina`, `/obsidian`, `/prompt-creator` live in a separate private repo (moved out 30-nov: this repo is public).
 - **Creative default** for any web/landing/mini-app/image/video → `protocols/parametric-creation.md`
   **Phase 0 BEFORE any prompt or component:** ask for his references → if none, bring 3-5 from the
   shelf (refero, 60fps, collectui) and SHOW them → survey our own systems → get the anti-reference.

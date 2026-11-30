@@ -22,6 +22,7 @@ When the trigger fires, load the protocol file.
 | About to assume something based on memory | `protocols/memory-vs-reality.md` |
 | About to write code in a repo | `protocols/survey-before-building.md` |
 | About to make a destructive/irreversible change | `protocols/blast-radius.md` |
+| Just finished an initial or big deploy (new host/domain/service/panel, auth, firewall, new public surface) | `protocols/post-deploy-security-checklist.md` — BASIC always, +MEDIUM (`/gstack-cso`) on initial/big; no report, no "done" |
 | User idea conflicts with verified evidence | `protocols/pushback-protocol.md` |
 | Context length growing (>50 messages) | `protocols/compaction-ritual.md` |
 | Switching between exploring and executing | `protocols/mode-separation.md` |

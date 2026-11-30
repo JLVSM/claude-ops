@@ -1,14 +1,13 @@
 # State — claude-ops
 
-**Last updated:** 2026-09-13 by Claude session (Juan) — `parametric-creation` v2: **Phase 0 (references before prompts)** + the critique loop + Figma round-trip declined with reason. Consistency pass: this file said 17 protocols in two places while the index said 19 (build-fullstack-app and retrieval-protocol were shipped but never listed here). Fixed.
-**Repo status:** OPERATIONAL AT FULL CAPACITY. Rule #0 v2 + prime boot + **19 protocols** (16 failure-mode + prime + build-fullstack-app + retrieval-protocol) + **`_hot.md` hot cache** (read first, ≤~500 tok). References: 14 devs canonical + 1 PARTIAL (Carmack), 18 companies canonical, 5 primary-sources canonical + 1 PARTIAL, + thenomba-stack-canonical. Playbook: 16 canonical patterns + no-fabrication cases. Zero open build work; only optional reference-deepenings remain.
-
+**Last updated:** 2026-11-30 by Claude session (Juan) — `post-deploy-security-checklist` v2 shipped (the 23-oct original, unpushed until today, merged with a Netlify pass written the same day that had overwritten it in the working tree). Catch-up of what landed since 13-sep: `long-task-harness` + `source-first` playbooks (8-13 oct), parametric-creation pointers (8 and 22 oct), skills `/piscina`, `/obsidian`, `/prompt-creator` housed here then moved to a separate private repo (30-nov; this repo is public).
+**Repo status:** OPERATIONAL. Rule #0 v2 + prime boot + **20 protocols** (16 failure-mode + prime + build-fullstack-app + retrieval-protocol + post-deploy ritual) + **`_hot.md` hot cache** (read first, ≤~500 tok). References: 14 devs canonical + 1 PARTIAL (Carmack), 18 companies canonical, 5 primary-sources canonical + 1 PARTIAL, + thenomba-stack-canonical. Playbooks: 16 canonical patterns + no-fabrication cases + source-first + long-task-harness. Zero open build work; only optional reference-deepenings remain.
 ## 🟢 Complete (in main)
 
 - `README.md`, `CLAUDE.md`
 - `docs/foundational-brief.md`, `docs/decisions.md` (3 ADRs), `docs/glossary.md`, `docs/architecture.md`, `docs/state.md`
 - `protocols/README.md` (index 19/19 ACTIVE: 16 failure-mode + 1 boot + 1 build-defaults + 1 retrieval)
-- **19 protocols ACTIVE** (all full content):
+- **20 protocols ACTIVE** (all full content):
   - `no-fabrication.md` (Rule #0 — **v2** 2026-06-10: stakes×cost matrix, compressed always-load core, cases moved to `playbooks/no-fabrication-cases.md`)
   - `prime.md` (boot protocol — operator command `prime`: loads Rule #0, operator context, open threads)
   - `error-loop-detection.md`, `memory-vs-reality.md`, `survey-before-building.md`
@@ -18,6 +17,7 @@
   - `triangulate-references.md`, `layer-by-layer.md`, `functional-first.md`, `realistic-ambitious.md`
   - `parametric-creation.md` (**v2** 2026-09-13: crear por vector/parámetro/estructura, no ruido random; norte = resumible/escalable/cuantificable. **Phase 0 = referencias ANTES del prompt** — cuestionario de arranque, la shelf curada, la anti-referencia, y cada parámetro trazado a una referencia. Trigger: crear web/landing/mini-app/imagen/vídeo/contenido)
   - `build-fullstack-app.md` (2026-07-03: defaults WHEN→THEN por capa sobre el stack canónico + ship protocol right-sized. Destilado de la triage de ByteByteGo)
+  - `post-deploy-security-checklist.md` (**v2** 2026-11-30: BASIC 11 checks always + MEDIUM 8 on initial/big deploys via `/gstack-cso`; born from 2026-10-12, a private panel in a public publish dir and an origin reachable by raw IP)
   - `retrieval-protocol.md` (2026-07-10: escalera de lectura con presupuesto de tokens — `_hot.md` primero, ≤5 ficheros por consulta. Patrón LLM-Wiki de Karpathy)
 
 - `playbooks/pro-dev-references.md` — **16 canonical** (10 devs/orgs + 6 operator-specified Mag7: Microsoft, Apple, NVIDIA, Meta, Alphabet, AWS)

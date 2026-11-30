@@ -23,8 +23,9 @@ Each protocol = one failure mode I commit, codified as algorithmic rule (Rule #0
 | [parametric-creation.md](./parametric-creation.md) | ✅ ACTIVE (v2) | Creating web/landing/mini-app/image/video/content | medium |
 | [build-fullstack-app.md](./build-fullstack-app.md) | ✅ ACTIVE | About to build an app/web on the TheNomba stack | high |
 | [retrieval-protocol.md](./retrieval-protocol.md) | ✅ ACTIVE | Session start / pulling context from this repo | high (boot-adjacent) |
+| [post-deploy-security-checklist.md](./post-deploy-security-checklist.md) | ✅ ACTIVE (v2) | Just finished an initial or big deploy | high |
 
-**Total: 19 protocols ACTIVE** (16 failure-mode + 1 boot + 1 build-defaults + 1 retrieval).
+**Total: 20 protocols ACTIVE** (16 failure-mode + 1 boot + 1 build-defaults + 1 retrieval + 1 post-deploy ritual).
 
 ## Quality bar (Rule #0 format)
 
