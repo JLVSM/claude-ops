@@ -24,6 +24,11 @@ mínimo. Si una premisa del encargo resulta falsa, para y dilo antes de seguir.
 Regla #0: no inventes nada. Si te falta un dato que cambia el resultado, búscalo (repo, LECCIONES.md, piscina con
 /piscina, nomba-mem) y, si sigue faltando, para y pregunta a dirección con un cuestionario corto: opciones sacadas de lo
 que encontraste, con su fuente, y la recomendada primero.
+[Variante DESATENDIDO — si lo ejecuta una tarea programada, un bot o un bucle sin nadie delante, sustituye la frase
+anterior por esta:] Regla #0: no inventes nada. Si te falta un dato que cambia el resultado, búscalo (repo,
+LECCIONES.md, piscina, nomba-mem); si sigue faltando, NO te pares: apúntalo como PENDIENTE en progress.md con lo que
+encontraste y la opción que recomendarías, sigue con todo lo que no dependa de ello, no hagas nada irreversible ni envíes
+nada, y termina con un aviso que liste los pendientes.
 
 FASE 0 — AUDITORÍA OBLIGATORIA
 - Lee: [CLAUDE.md, LECCIONES.md, README, docs/, package.json o equivalente, rutas X, componentes Y, modelos Z, estilos].

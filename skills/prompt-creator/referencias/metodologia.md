@@ -6,6 +6,7 @@ Elige solo las que el encargo necesita. Pegar las veinte en un cambio de botón 
 ## Siempre
 | Cuándo | Cláusula para el prompt | Origen |
 |---|---|---|
+| Falta un dato y nadie delante (tarea programada, bot, bucle) | «No te pares: apunta el dato como PENDIENTE en `progress.md` con lo encontrado y tu recomendación, sigue con lo que no dependa de él, nada irreversible ni enviado, y avisa al final con los pendientes.» | decisión de dirección (30-nov-2026) |
 | Falta un dato | «Lo que no sepas y cambie el resultado: búscalo (memoria, nomba-mem, piscina, proyecto) y, si sigue faltando, para y pregunta a dirección con un cuestionario corto (opciones sacadas de lo encontrado, con fuente, la recomendada primero). Nunca lo supongas.» | decisión de dirección (30-nov-2026) · Regla #0 |
 | Todo encargo | «Regla #0: no inventes. Cada dato, cifra, nombre o capacidad lleva su fuente; si no la hay, dilo y márcalo como no verificado.» | `claude-ops-ref/protocols/no-fabrication.md` |
 | Hay repo | «Antes de añadir nada, inventaría lo que ya existe (scripts, componentes, patrones, convenciones) y reutilízalo.» | `protocols/survey-before-building.md` |

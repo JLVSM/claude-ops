@@ -56,6 +56,7 @@ personales ni disponibilidad de colaboradores: se extraen del repo o del contrat
 15. ¿Hay alguna cifra, nombre o capacidad sin fuente?
 16. ¿Lleva datos personales, claves, chats o citas literales de dirección? (si sí, fuera)
 17. ¿Dice al agente que busque y, si falta, pregunte con cuestionario lo que no sepa, en vez de suponerlo?
+18. ¿Está claro quién lo ejecuta? Si es desatendido, ¿lleva la variante (PENDIENTE, seguir, nada irreversible, aviso final) en vez de parar a preguntar?
 
 ## Modos especiales
 Los modos (crear, mejorar, implementar, corto, mega, idea caótica, investigación) y qué entrega cada uno están en `SKILL.md`.

@@ -106,8 +106,8 @@ def revisar(texto: str, modo: str = "completo") -> tuple:
             errores.append(f"cifra en el contexto sin fuente: «{linea.strip()[:70]}» (ruta, URL o «verificar»)")
     if not re.search(r"Regla #0|no inventes|no inventar|nada inventado|no (?:lo )?supongas", texto, re.I):
         errores.append("falta la cláusula de no inventar (Regla #0): lo que no se sepa se busca o se pregunta")
-    if not re.search(r"pregunt|cuestionario", texto, re.I):
-        avisos.append("no dice qué hacer cuando falte un dato: «búscalo y, si falta, pregunta con un cuestionario corto»")
+    if not re.search(r"pregunt|cuestionario|PENDIENTE", texto, re.I):
+        avisos.append("no dice qué hacer cuando falte un dato: con alguien delante, cuestionario; desatendido, PENDIENTE y seguir")
     limpio = texto
     for r in ROLES:
         limpio = limpio.replace(r, "")

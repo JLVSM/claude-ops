@@ -35,8 +35,12 @@ Si la petición es imposible, ilegal o descansa en una premisa no demostrada, **
   `~/Spacexito/memoria/{piezas,campanas,metodos}/` con su «Lo que aprendimos»: **cada lección aplicable entra en el prompt
   como restricción o como caso de prueba**.
 - El proyecto: su `CLAUDE.md`, `LECCIONES.md`, `README`, `docs/` (si hay repo, el prompt manda auditarlo; tú no lo inventas).
-- Herramientas: `/novedades <término>` antes de nombrar cualquier librería o servicio (veredictos 🟢🟢/🟢/🔵/🟡/🔴: se
-  respetan). **Que /novedades no lo tenga no significa que no lo usemos:** busca también en la piscina (`servicios/`,
+- **`/novedades`, a fondo** (no solo para el veredicto de una herramienta): qué sabemos del tema, qué técnicas,
+  galerías, kits y patrones ya están evaluados, y qué ha entrado hace poco. Con `cd ~/Claudito/Security`:
+  `python3 scripts/novedades.py <tema>` (todo lo que lo menciona) · `--dias 14` (lo nuevo: puede cambiar el enfoque) ·
+  `--verdicto 🟢🟢` (lo adoptado y de alto valor) · `<término> --full` (la entrada entera de lo que vayas a usar). Lo
+  aplicable entra en el prompt: la herramienta con su veredicto, la técnica como paso, el riesgo como restricción.
+  Veredictos 🟢🟢/🟢/🔵/🟡/🔴: se respetan; lo 🔴 no se propone. **Que /novedades no lo tenga no significa que no lo usemos:** busca también en la piscina (`servicios/`,
   `campanas/MEDICION-POR-SITIO.md`, las fichas) antes de darlo por no evaluado.
 - Fuera: WebSearch (modo standard; el extended, más caro, solo si lo standard sale escaso o viejo) y la escalera de
   `claude-ops-ref/playbooks/source-first.md` (P primaria · S secundaria · U sin origen). Lo U no entra como hecho: entra
@@ -101,10 +105,16 @@ Vale para ti al redactar y para el agente que ejecute el prompt.
    - 2-4 opciones sacadas de lo encontrado (la fuente, en la descripción de cada opción), la recomendada primero con
      «(Recomendada)»; siempre puede responder otra cosa;
    - nada de preguntas de relleno («¿lo quieres bonito?», «¿qué framework?» si hay repo, «¿añado pruebas?»).
-3. **Lo que no cambia el resultado no se pregunta:** entra en la FASE 0 como «verificar».
-4. **Nunca se rellena un hueco con una suposición presentada como dato.** Si no hay respuesta, el prompt lo dice como
+3. **Quién ejecutará el prompt** (pregunta fija del cuestionario si no está claro): ¿Juan delante, o algo solo — el
+   canario, una tarea programada, un bucle de noche, Cursor, los bots de Grok? Opciones: «Contigo delante (Recomendada si
+   es una sesión)» · «Desatendido (tarea programada, bot, bucle)» · «Los dos». Con **desatendido**, el prompt lleva la
+   variante desatendida de la plantilla: lo que falte se apunta como PENDIENTE en `progress.md`, se sigue con todo lo
+   que no dependa de ello, no se hace nada irreversible ni se envía nada, y se avisa al final con la lista de pendientes.
+   Un trabajo solo nunca se queda parado esperando una respuesta.
+4. **Lo que no cambia el resultado no se pregunta:** entra en la FASE 0 como «verificar».
+5. **Nunca se rellena un hueco con una suposición presentada como dato.** Si no hay respuesta, el prompt lo dice como
    pendiente y la FASE 0 lo resuelve o para.
-5. **Las respuestas se apuntan:** en el prompt como «decisión de dirección (fecha): …»; si sirven más allá de este
+6. **Las respuestas se apuntan:** en el prompt como «decisión de dirección (fecha): …»; si sirven más allá de este
    encargo, en la piscina (`decisiones.md`) o en la memoria del proyecto.
 
 ## Nunca
